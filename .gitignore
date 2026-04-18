@@ -1,0 +1,27 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+
+# Model artifacts and local data
+artifacts/
+data/
+
+# OS/editor
+.DS_Store
+.vscode/
+
+# Next.js frontend
+web/.next/
+web/node_modules/
+web/.env.local
+web/.env
+# Secrets and Windows metadata
+kaggle.json
+*.kaggle.json
+*.Zone.Identifier
